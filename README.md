@@ -9,18 +9,18 @@
 **Offline-first Android photo & video gallery with zero cloud servers, zero accounts, and zero tracking.**
 
 <p>
-  <a href="https://github.com/hmmak0/PhotoCrypt-Releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/hmmak0/PhotoCrypt-Releases?style=for-the-badge&color=13B8A7&label=Latest%20APK" alt="Latest Release" />
+  <a href="https://github.com/hmmak0/Wintrex-Technology-Release/releases/latest">
+    <img src="https://img.shields.io/github/v/release/hmmak0/Wintrex-Technology-Release?style=for-the-badge&color=13B8A7&label=Latest%20APK" alt="Latest Release" />
   </a>
-  <a href="https://github.com/hmmak0/PhotoCrypt-Releases/releases/latest/download/PhotoCrypt.apk">
-    <img src="https://img.shields.io/github/downloads/hmmak0/PhotoCrypt-Releases/total?style=for-the-badge&color=0D9488&label=Downloads" alt="Downloads" />
+  <a href="https://github.com/hmmak0/Wintrex-Technology-Release/releases/latest/download/PhotoCrypt.apk">
+    <img src="https://img.shields.io/github/downloads/hmmak0/Wintrex-Technology-Release/total?style=for-the-badge&color=0D9488&label=Downloads" alt="Downloads" />
   </a>
   <img src="https://img.shields.io/badge/Platform-Android-1F2937?style=for-the-badge&logo=android&logoColor=A7F3D0" alt="Android" />
   <img src="https://img.shields.io/badge/Tracking-Zero-1F2937?style=for-the-badge&color=18212E" alt="Zero Tracking" />
 </p>
 
 <p>
-  <a href="https://github.com/hmmak0/PhotoCrypt-Releases/releases/latest/download/PhotoCrypt.apk"><strong>Download Latest APK</strong></a>
+  <a href="https://github.com/hmmak0/Wintrex-Technology-Release/releases/latest/download/PhotoCrypt.apk"><strong>Download Latest APK</strong></a>
   &nbsp;·&nbsp;
   <a href="https://wintrex.pp.ua/apps/photocrypt"><strong>Official Website</strong></a>
   &nbsp;·&nbsp;
@@ -129,7 +129,7 @@
 
 ## How to Install the APK on Android
 
-1. Download **`PhotoCrypt.apk`** from the **[Latest Release](https://github.com/hmmak0/PhotoCrypt-Releases/releases/latest)**.
+1. Download **`PhotoCrypt.apk`** from the **[Latest Release](https://github.com/hmmak0/Wintrex-Technology-Release/releases/latest)**.
 2. *(Optional)* Verify the file's **SHA-256 checksum** against the value listed in the release notes.
 3. Tap the downloaded `PhotoCrypt.apk` file on your Android device.
 4. If Android prompts you, enable **Install unknown apps** for your browser or file manager, then tap **Install**.
